@@ -1,8 +1,8 @@
 {
   "plugins": {
     "sf-platform-extras": {
-      "version": "1.0.12",
-      "hash": "a49f00a9658ce1adfb20f2fe7ed691c78679aff31a600f7673ee4042fa7ac437",
+      "version": "1.0.13",
+      "hash": "31f4c1a2dbddd448a653fba25065d065615c826185fb28ad0df9f56bff33ca3f",
       "skills": [
         "agentforce-hyperclassifier-configure",
         "agentforce-offline-experimentation-run",
@@ -17,6 +17,7 @@
         "dx-org-shape-manage",
         "dx-org-snapshot-manage",
         "dx-packaging-convert-1gp-to-2gp-create",
+        "dx-packaging-move-to-2gp-subscriber-migration-plan-generate",
         "dx-scratch-def-configure",
         "external-diagram-mermaid-generate",
         "platform-agenticsetup-categories-get",
@@ -30,8 +31,8 @@
       ]
     },
     "sf-experience-extras": {
-      "version": "1.0.6",
-      "hash": "8c88fb83d4e45b8a693f027960b12d9581678cc772c5422d149b645c25b6d6a4",
+      "version": "1.0.7",
+      "hash": "80e526eae1398a9965ec9907b2afec0ae0db6abf0204955eb0bd858df0d1db43",
       "skills": [
         "experience-afv-analytics-query",
         "experience-app-mcp-delivery-generate",
@@ -53,8 +54,8 @@
       ]
     },
     "sf-field-service": {
-      "version": "1.0.4",
-      "hash": "b35dc8d4a9b47c80224cb51e1e46a917560be7f111183b2062856a6883949575",
+      "version": "1.0.5",
+      "hash": "6541754ae009af7a1a7b89b25aaa9c37d256692b299e0c2c21aafdd95388ef47",
       "skills": [
         "field-service-data-capture-form-deployer-configure",
         "field-service-data-capture-form-designer-configure",
@@ -92,8 +93,8 @@
       ]
     },
     "sf-service-itsm": {
-      "version": "1.0.5",
-      "hash": "de37a288b05c0e4ba1c3a4c1a3f8b34f5701ee14d998b200c395b66612a8a2a2",
+      "version": "1.0.6",
+      "hash": "6ce302bbad05d42486e24dfca35d13d93101991053721925c93b62fef091219a",
       "skills": [
         "service-add-agents-to-contact-center-create",
         "service-agentforce-contact-center-coordinate",
@@ -148,13 +149,14 @@
       ]
     },
     "sf-industries-misc": {
-      "version": "1.0.6",
-      "hash": "96333008f472c486ffdf6ede79bf14f9f1a262f0e5c0b3e62c86ca0131aa26f9",
+      "version": "1.0.7",
+      "hash": "aa41f99df828f5905d4e3084c21e9d13afdb16fd7684df8e311c7822b1df4f68",
       "skills": [
         "afcc-setup-coordinate",
         "insurance-brokerage-agency-billing-configure",
         "life-sciences-fieldsalesrep-coordinate",
         "life-sciences-kam-coordinate",
+        "life-sciences-ordermanagement-configure",
         "life-sciences-prerequisites-validate",
         "life-sciences-territory-configure",
         "marketing-message-test",
@@ -163,7 +165,8 @@
         "nonprofit-volunteer-management-records-create",
         "nonprofit-volunteer-management-structure-generate",
         "sales-agentforce-pipeline-management-configure",
-        "sales-call-scoring-configure"
+        "sales-call-scoring-configure",
+        "sales-partner-enablement-program-create"
       ]
     }
   },
@@ -407,6 +410,7 @@
     "dx-org-shape-manage": "sf-platform-extras",
     "dx-org-snapshot-manage": "sf-platform-extras",
     "dx-packaging-convert-1gp-to-2gp-create": "sf-platform-extras",
+    "dx-packaging-move-to-2gp-subscriber-migration-plan-generate": "sf-platform-extras",
     "dx-scratch-def-configure": "sf-platform-extras",
     "experience-afv-analytics-query": "sf-experience-extras",
     "experience-app-mcp-delivery-generate": "sf-experience-extras",
@@ -434,6 +438,7 @@
     "insurance-brokerage-agency-billing-configure": "sf-industries-misc",
     "life-sciences-fieldsalesrep-coordinate": "sf-industries-misc",
     "life-sciences-kam-coordinate": "sf-industries-misc",
+    "life-sciences-ordermanagement-configure": "sf-industries-misc",
     "life-sciences-prerequisites-validate": "sf-industries-misc",
     "life-sciences-territory-configure": "sf-industries-misc",
     "marketing-message-test": "sf-industries-misc",
@@ -459,6 +464,7 @@
     "platform-role-hierarchy-apply": "sf-platform-extras",
     "sales-agentforce-pipeline-management-configure": "sf-industries-misc",
     "sales-call-scoring-configure": "sf-industries-misc",
+    "sales-partner-enablement-program-create": "sf-industries-misc",
     "service-add-agents-to-contact-center-create": "sf-service-itsm",
     "service-agentforce-contact-center-coordinate": "sf-service-itsm",
     "service-catalog-template-coordinate": "sf-service-itsm",
@@ -490,10 +496,10 @@
     "tableau-next-asset-create": "sf-crm-analytics"
   },
   "retired": {},
-  "upstreamSha": "b757b21a206bd963b747f9088e147f2fb777986a",
+  "upstreamSha": "52bfe20111596663344e5592398389da8ffce596",
   "external": {
     "b2c-developer-tooling": {
-      "sha": "e607ad22e801e63e85ecb3d91e337f58c393a66c",
+      "sha": "25cd0701bb7563f616248675e03d000da47bbe53",
       "plugins": [
         "b2c",
         "b2c-cli",
