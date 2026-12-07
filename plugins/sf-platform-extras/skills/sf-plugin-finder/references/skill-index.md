@@ -35,6 +35,7 @@ Every skill in a specialist plugin, with the plugin that provides it. Search thi
 | `insurance-brokerage-agency-billing-configure` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `life-sciences-fieldsalesrep-coordinate` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `life-sciences-kam-coordinate` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
+| `life-sciences-ordermanagement-configure` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `life-sciences-prerequisites-validate` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `life-sciences-territory-configure` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `marketing-message-test` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
@@ -52,6 +53,7 @@ Every skill in a specialist plugin, with the plugin that provides it. Search thi
 | `omnistudio-omniscript-generate` | `sf-omnistudio` | `sf-omnistudio@cloudzlab` |
 | `sales-agentforce-pipeline-management-configure` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `sales-call-scoring-configure` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
+| `sales-partner-enablement-program-create` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `service-add-agents-to-contact-center-create` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
 | `service-agentforce-contact-center-coordinate` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
 | `service-catalog-template-coordinate` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
