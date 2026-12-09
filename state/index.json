@@ -1,8 +1,8 @@
 {
   "plugins": {
     "sf-platform-extras": {
-      "version": "1.0.13",
-      "hash": "31f4c1a2dbddd448a653fba25065d065615c826185fb28ad0df9f56bff33ca3f",
+      "version": "1.0.14",
+      "hash": "c0d2739f650ba8ac817a4e053848f7c286344a372f631ce9f39a7c8767cd30d6",
       "skills": [
         "agentforce-hyperclassifier-configure",
         "agentforce-offline-experimentation-run",
@@ -496,10 +496,10 @@
     "tableau-next-asset-create": "sf-crm-analytics"
   },
   "retired": {},
-  "upstreamSha": "52bfe20111596663344e5592398389da8ffce596",
+  "upstreamSha": "17cd7cfdf33347e1d2ae129e54e6c324b5cc080c",
   "external": {
     "b2c-developer-tooling": {
-      "sha": "25cd0701bb7563f616248675e03d000da47bbe53",
+      "sha": "2f17953f34f7ab1945026660da4bb2b75a52d02b",
       "plugins": [
         "b2c",
         "b2c-cli",
