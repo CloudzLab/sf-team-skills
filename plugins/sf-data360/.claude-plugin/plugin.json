@@ -1,6 +1,6 @@
 {
   "name": "sf-data360",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Data 360 (Data Cloud) Code Extensions: create, test and deploy custom Python/PySpark scripts and functions that transform data lake objects.",
   "author": {
     "name": "CloudzLab"

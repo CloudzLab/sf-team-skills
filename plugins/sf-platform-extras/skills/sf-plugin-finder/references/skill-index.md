@@ -5,11 +5,15 @@ Every skill in a specialist plugin, with the plugin that provides it. Search thi
 | Skill | Plugin | Install |
 |---|---|---|
 | `afcc-setup-coordinate` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
+| `agentic-mobile-apps-create` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `commerce-b2b-store-create` | `sf-commerce` | `sf-commerce@cloudzlab` |
 | `commerce-react-storefront-create` | `sf-commerce` | `sf-commerce@cloudzlab` |
 | `consumer-goods-promotion-bo-api-deploy` | `sf-consumer-goods` | `sf-consumer-goods@cloudzlab` |
 | `crm-analytics-wave-generate` | `sf-crm-analytics` | `sf-crm-analytics@cloudzlab` |
+| `data360-ace-agent-configure` | `sf-data360` | `sf-data360@cloudzlab` |
+| `data360-ace-telemetry-observe` | `sf-data360` | `sf-data360@cloudzlab` |
 | `data360-code-extension-generate` | `sf-data360` | `sf-data360@cloudzlab` |
+| `data360-context-pack-generate` | `sf-data360` | `sf-data360@cloudzlab` |
 | `experience-afv-analytics-query` | `sf-experience-extras` | `sf-experience-extras@cloudzlab` |
 | `experience-app-mcp-delivery-generate` | `sf-experience-extras` | `sf-experience-extras@cloudzlab` |
 | `experience-app-mcp-generate` | `sf-experience-extras` | `sf-experience-extras@cloudzlab` |
@@ -51,7 +55,6 @@ Every skill in a specialist plugin, with the plugin that provides it. Search thi
 | `omnistudio-flexcard-generate` | `sf-omnistudio` | `sf-omnistudio@cloudzlab` |
 | `omnistudio-integration-procedure-generate` | `sf-omnistudio` | `sf-omnistudio@cloudzlab` |
 | `omnistudio-omniscript-generate` | `sf-omnistudio` | `sf-omnistudio@cloudzlab` |
-| `sales-agentforce-pipeline-management-configure` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `sales-call-scoring-configure` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `sales-partner-enablement-program-create` | `sf-industries-misc` | `sf-industries-misc@cloudzlab` |
 | `service-add-agents-to-contact-center-create` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
@@ -69,6 +72,7 @@ Every skill in a specialist plugin, with the plugin that provides it. Search thi
 | `service-itsm-agentic-setup-incident-sla-configure` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
 | `service-itsm-agentic-setup-uel-user-create` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
 | `service-itsm-channels-coordinate` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
+| `service-itsm-coexist-configure` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
 | `service-itsm-incident-mgmt-configure` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
 | `service-itsm-incident-priority-configure` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
 | `service-itsm-slack-itservice-configure` | `sf-service-itsm` | `sf-service-itsm@cloudzlab` |
