@@ -1,11 +1,13 @@
 {
   "plugins": {
     "sf-platform-extras": {
-      "version": "1.0.14",
-      "hash": "c0d2739f650ba8ac817a4e053848f7c286344a372f631ce9f39a7c8767cd30d6",
+      "version": "1.0.15",
+      "hash": "6ef8354ce3362fda6083a8149c283b3cbae9635500b5830ebc8d9c6fa8271bfc",
       "skills": [
         "agentforce-hyperclassifier-configure",
         "agentforce-offline-experimentation-run",
+        "agentforce-voice-generate",
+        "agentforce-voice-readiness-analyze",
         "design-systems-slds-apply",
         "design-systems-slds-validate",
         "design-systems-slds2-migrate",
@@ -31,8 +33,8 @@
       ]
     },
     "sf-experience-extras": {
-      "version": "1.0.7",
-      "hash": "80e526eae1398a9965ec9907b2afec0ae0db6abf0204955eb0bd858df0d1db43",
+      "version": "1.0.8",
+      "hash": "9770dd80094e4e5e9389beb0ff898cfdad59f2b6668ac6f48a39da0daeb71c50",
       "skills": [
         "experience-afv-analytics-query",
         "experience-app-mcp-delivery-generate",
@@ -47,10 +49,13 @@
       ]
     },
     "sf-data360": {
-      "version": "1.0.3",
-      "hash": "ff98655a0b8adc5ce649508ff17558b551e388b20e323cb3d22acb93895e3b3f",
+      "version": "1.0.4",
+      "hash": "91e2a3515aab499d5d13198ecd41ff256d5fdd6c66444a4b1faa1c9954041509",
       "skills": [
-        "data360-code-extension-generate"
+        "data360-ace-agent-configure",
+        "data360-ace-telemetry-observe",
+        "data360-code-extension-generate",
+        "data360-context-pack-generate"
       ]
     },
     "sf-field-service": {
@@ -71,8 +76,8 @@
       ]
     },
     "sf-omnistudio": {
-      "version": "1.0.2",
-      "hash": "119b751d46346beaa35c84da411652d11426c102f2b8acbfeef7e6c0d6ab8f7e",
+      "version": "1.0.3",
+      "hash": "4b4452227a95e06b2674eb8090749e756fa480557b979f7d92c7b6a9c335f62f",
       "skills": [
         "omnistudio-callable-apex-generate",
         "omnistudio-datamapper-generate",
@@ -93,8 +98,8 @@
       ]
     },
     "sf-service-itsm": {
-      "version": "1.0.6",
-      "hash": "6ce302bbad05d42486e24dfca35d13d93101991053721925c93b62fef091219a",
+      "version": "1.0.7",
+      "hash": "7fee6b84a9d974f30e670fca444135f83c41c3640932144bc447cb75c37bb62a",
       "skills": [
         "service-add-agents-to-contact-center-create",
         "service-agentforce-contact-center-coordinate",
@@ -111,6 +116,7 @@
         "service-itsm-agentic-setup-incident-sla-configure",
         "service-itsm-agentic-setup-uel-user-create",
         "service-itsm-channels-coordinate",
+        "service-itsm-coexist-configure",
         "service-itsm-incident-mgmt-configure",
         "service-itsm-incident-priority-configure",
         "service-itsm-slack-itservice-configure",
@@ -149,10 +155,11 @@
       ]
     },
     "sf-industries-misc": {
-      "version": "1.0.7",
-      "hash": "aa41f99df828f5905d4e3084c21e9d13afdb16fd7684df8e311c7822b1df4f68",
+      "version": "1.0.8",
+      "hash": "74e2629bbd58ad599b9be9f6a00bdf7ed0c2ede849dcbf8f05664b0cfc6ffa03",
       "skills": [
         "afcc-setup-coordinate",
+        "agentic-mobile-apps-create",
         "insurance-brokerage-agency-billing-configure",
         "life-sciences-fieldsalesrep-coordinate",
         "life-sciences-kam-coordinate",
@@ -164,7 +171,6 @@
         "nonprofit-volunteer-management-model-get",
         "nonprofit-volunteer-management-records-create",
         "nonprofit-volunteer-management-structure-generate",
-        "sales-agentforce-pipeline-management-configure",
         "sales-call-scoring-configure",
         "sales-partner-enablement-program-create"
       ]
@@ -394,11 +400,17 @@
     "afcc-setup-coordinate": "sf-industries-misc",
     "agentforce-hyperclassifier-configure": "sf-platform-extras",
     "agentforce-offline-experimentation-run": "sf-platform-extras",
+    "agentforce-voice-generate": "sf-platform-extras",
+    "agentforce-voice-readiness-analyze": "sf-platform-extras",
+    "agentic-mobile-apps-create": "sf-industries-misc",
     "commerce-b2b-store-create": "sf-commerce",
     "commerce-react-storefront-create": "sf-commerce",
     "consumer-goods-promotion-bo-api-deploy": "sf-consumer-goods",
     "crm-analytics-wave-generate": "sf-crm-analytics",
+    "data360-ace-agent-configure": "sf-data360",
+    "data360-ace-telemetry-observe": "sf-data360",
     "data360-code-extension-generate": "sf-data360",
+    "data360-context-pack-generate": "sf-data360",
     "design-systems-slds-apply": "sf-platform-extras",
     "design-systems-slds-validate": "sf-platform-extras",
     "design-systems-slds2-migrate": "sf-platform-extras",
@@ -462,7 +474,6 @@
     "platform-models-api-configure": "sf-platform-extras",
     "platform-policy-rule-generate": "sf-platform-extras",
     "platform-role-hierarchy-apply": "sf-platform-extras",
-    "sales-agentforce-pipeline-management-configure": "sf-industries-misc",
     "sales-call-scoring-configure": "sf-industries-misc",
     "sales-partner-enablement-program-create": "sf-industries-misc",
     "service-add-agents-to-contact-center-create": "sf-service-itsm",
@@ -480,6 +491,7 @@
     "service-itsm-agentic-setup-incident-sla-configure": "sf-service-itsm",
     "service-itsm-agentic-setup-uel-user-create": "sf-service-itsm",
     "service-itsm-channels-coordinate": "sf-service-itsm",
+    "service-itsm-coexist-configure": "sf-service-itsm",
     "service-itsm-incident-mgmt-configure": "sf-service-itsm",
     "service-itsm-incident-priority-configure": "sf-service-itsm",
     "service-itsm-slack-itservice-configure": "sf-service-itsm",
@@ -496,7 +508,7 @@
     "tableau-next-asset-create": "sf-crm-analytics"
   },
   "retired": {},
-  "upstreamSha": "17cd7cfdf33347e1d2ae129e54e6c324b5cc080c",
+  "upstreamSha": "b7627a930f339a4f613449a5239548538b401e6d",
   "external": {
     "b2c-developer-tooling": {
       "sha": "2f17953f34f7ab1945026660da4bb2b75a52d02b",
