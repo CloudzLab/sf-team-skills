@@ -1,8 +1,8 @@
 {
   "plugins": {
     "sf-platform-extras": {
-      "version": "1.0.15",
-      "hash": "6ef8354ce3362fda6083a8149c283b3cbae9635500b5830ebc8d9c6fa8271bfc",
+      "version": "1.0.16",
+      "hash": "e6cc1674c85a766ea18e1f365c08573a4e9b60cdb921a2b8cf578c6e6c2227d9",
       "skills": [
         "agentforce-hyperclassifier-configure",
         "agentforce-offline-experimentation-run",
@@ -394,6 +394,16 @@
       "dx-packaging-move-to-2gp-migrate",
       "dx-packaging-push-upgrade-configure",
       "dx-pkg-post-install-configure"
+    ],
+    "compute": [
+      "compute-deploy",
+      "compute-develop",
+      "compute-invoke",
+      "compute-observe",
+      "compute-retrieve",
+      "compute-scale",
+      "compute-setup",
+      "compute-teardown"
     ]
   },
   "assignments": {
@@ -508,10 +518,10 @@
     "tableau-next-asset-create": "sf-crm-analytics"
   },
   "retired": {},
-  "upstreamSha": "b7627a930f339a4f613449a5239548538b401e6d",
+  "upstreamSha": "fab973be4785b7f18d776479b74636c62490bb04",
   "external": {
     "b2c-developer-tooling": {
-      "sha": "2f17953f34f7ab1945026660da4bb2b75a52d02b",
+      "sha": "b877820e61005eeb1b61e19532ee2aae11a16451",
       "plugins": [
         "b2c",
         "b2c-cli",
