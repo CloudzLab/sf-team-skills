@@ -112,6 +112,14 @@ Every skill in a specialist plugin, with the plugin that provides it. Search thi
 | `service-itsm-agentic-setup-employee-agent-configure` | `service-itsm` (Salesforce) | `service-itsm@salesforce` |
 | `service-itsm-agentic-setup-fulfiller-agent-configure` | `service-itsm` (Salesforce) | `service-itsm@salesforce` |
 | `service-itsm-agentic-setup-itsm-agentforce-permset-assign` | `service-itsm` (Salesforce) | `service-itsm@salesforce` |
+| `compute-deploy` | `compute` (Salesforce) | `compute@salesforce` |
+| `compute-develop` | `compute` (Salesforce) | `compute@salesforce` |
+| `compute-invoke` | `compute` (Salesforce) | `compute@salesforce` |
+| `compute-observe` | `compute` (Salesforce) | `compute@salesforce` |
+| `compute-retrieve` | `compute` (Salesforce) | `compute@salesforce` |
+| `compute-scale` | `compute` (Salesforce) | `compute@salesforce` |
+| `compute-setup` | `compute` (Salesforce) | `compute@salesforce` |
+| `compute-teardown` | `compute` (Salesforce) | `compute@salesforce` |
 | `dx-packaging-move-to-2gp-migrate` | `dx-packaging` (Salesforce) | `dx-packaging@salesforce` |
 | `dx-packaging-push-upgrade-configure` | `dx-packaging` (Salesforce) | `dx-packaging@salesforce` |
 | `dx-pkg-post-install-configure` | `dx-packaging` (Salesforce) | `dx-packaging@salesforce` |
