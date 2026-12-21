@@ -1,8 +1,8 @@
 {
   "plugins": {
     "sf-platform-extras": {
-      "version": "1.0.16",
-      "hash": "e6cc1674c85a766ea18e1f365c08573a4e9b60cdb921a2b8cf578c6e6c2227d9",
+      "version": "1.0.17",
+      "hash": "a3531d423150cecbe6f17e05221d27fa6db4203734231cfbea9c3d569428a30a",
       "skills": [
         "agentforce-hyperclassifier-configure",
         "agentforce-offline-experimentation-run",
@@ -521,9 +521,10 @@
   "upstreamSha": "fab973be4785b7f18d776479b74636c62490bb04",
   "external": {
     "b2c-developer-tooling": {
-      "sha": "b877820e61005eeb1b61e19532ee2aae11a16451",
+      "sha": "19be3e868d9a11b78de7baed38675aa3832bfb0f",
       "plugins": [
         "b2c",
+        "b2c-agentic",
         "b2c-cli",
         "b2c-dx-mcp",
         "b2c-ops",

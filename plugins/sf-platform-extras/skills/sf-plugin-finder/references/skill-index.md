@@ -206,3 +206,4 @@ Every skill in a specialist plugin, with the plugin that provides it. Search thi
 | `sfnext-create-figma-kit` | `storefront-next-figma` (Salesforce B2C Commerce) | `storefront-next-figma@b2c-developer-tooling` |
 | `figma-to-sfnext-pagedesigner` | `figma-to-sfnext-pagedesigner` (Salesforce B2C Commerce) | `figma-to-sfnext-pagedesigner@b2c-developer-tooling` |
 | `using-b2c-tooling-sdk` | `b2c-python-sdk` (Salesforce B2C Commerce) | `b2c-python-sdk@b2c-developer-tooling` |
+| `agentic-search-questionnaire` | `b2c-agentic` (Salesforce B2C Commerce) | `b2c-agentic@b2c-developer-tooling` |
